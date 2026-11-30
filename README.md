@@ -63,3 +63,7 @@ relaciones) aplicados a un dominio nuevo.
 ## Autor
 
 Michael Lata ([@Whiteherobot](https://github.com/Whiteherobot)). Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
